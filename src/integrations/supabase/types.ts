@@ -20,6 +20,7 @@ export type Database = {
           area: string
           created_at: string
         }
+        ComputedFields: never
         Insert: {
           alias: string
           area: string
@@ -45,6 +46,7 @@ export type Database = {
           unit_code: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           area: string
           code: string
@@ -83,6 +85,7 @@ export type Database = {
           entity_type: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_email?: string | null
@@ -114,6 +117,7 @@ export type Database = {
           id: string
           succeeded: boolean
         }
+        ComputedFields: never
         Insert: {
           badge_id: string
           created_at?: string
@@ -137,6 +141,7 @@ export type Database = {
           label: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           area_scoped?: boolean
           category: string
@@ -171,6 +176,7 @@ export type Database = {
           subject: string
           to_email: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           body: string
@@ -206,31 +212,32 @@ export type Database = {
       import_profiles: {
         Row: {
           area: string
-          code_map: Json
+          code_map: NonNullable<Json>
           created_at: string
           created_by: string | null
           id: string
-          layout: Json
+          layout: NonNullable<Json>
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           area: string
-          code_map?: Json
+          code_map?: NonNullable<Json>
           created_at?: string
           created_by?: string | null
           id?: string
-          layout: Json
+          layout: NonNullable<Json>
           name: string
           updated_at?: string
         }
         Update: {
           area?: string
-          code_map?: Json
+          code_map?: NonNullable<Json>
           created_at?: string
           created_by?: string | null
           id?: string
-          layout?: Json
+          layout?: NonNullable<Json>
           name?: string
           updated_at?: string
         }
@@ -261,6 +268,7 @@ export type Database = {
           start_date: string
           status: Database["public"]["Enums"]["leave_status"]
         }
+        ComputedFields: never
         Insert: {
           approver_email?: string | null
           area?: string
@@ -329,6 +337,7 @@ export type Database = {
           recipient_staff_id: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           body?: string | null
           created_at?: string
@@ -380,6 +389,7 @@ export type Database = {
           unit_code: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           approver_email?: string | null
           area: string
@@ -447,6 +457,7 @@ export type Database = {
           updated_at: string
           year: number
         }
+        ComputedFields: never
         Insert: {
           area: string
           created_at?: string
@@ -495,6 +506,7 @@ export type Database = {
           staff_id: string
           start_date: string | null
         }
+        ComputedFields: never
         Insert: {
           area?: string | null
           created_at?: string
@@ -543,6 +555,7 @@ export type Database = {
           capability_key: string
           role_id: string
         }
+        ComputedFields: never
         Insert: {
           capability_key: string
           role_id: string
@@ -580,6 +593,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -626,6 +640,7 @@ export type Database = {
           target_staff_id: string | null
           target_staff_name: string
         }
+        ComputedFields: never
         Insert: {
           approver_email?: string | null
           area: string
@@ -695,6 +710,7 @@ export type Database = {
           staff_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           area: string
           created_at?: string
@@ -751,6 +767,7 @@ export type Database = {
           switched_with_name: string | null
           unit_code: string | null
         }
+        ComputedFields: never
         Insert: {
           area: string
           created_at?: string
@@ -821,7 +838,7 @@ export type Database = {
           assigned_to: string | null
           badge_id: string | null
           created_at: string
-          custom_fields: Json
+          custom_fields: NonNullable<Json>
           date_of_hire: string | null
           delegated_to_email: string | null
           delegation_active: boolean
@@ -842,12 +859,13 @@ export type Database = {
           supervisor: string | null
           supervisor_email: string | null
         }
+        ComputedFields: never
         Insert: {
           area?: string | null
           assigned_to?: string | null
           badge_id?: string | null
           created_at?: string
-          custom_fields?: Json
+          custom_fields?: NonNullable<Json>
           date_of_hire?: string | null
           delegated_to_email?: string | null
           delegation_active?: boolean
@@ -873,7 +891,7 @@ export type Database = {
           assigned_to?: string | null
           badge_id?: string | null
           created_at?: string
-          custom_fields?: Json
+          custom_fields?: NonNullable<Json>
           date_of_hire?: string | null
           delegated_to_email?: string | null
           delegation_active?: boolean
@@ -905,6 +923,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -930,6 +949,7 @@ export type Database = {
           staff_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           password_hash?: string | null
@@ -961,8 +981,9 @@ export type Database = {
           type: string
           updated_at: string
           updated_by: string | null
-          value: Json
+          value: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           description?: string | null
           group?: string
@@ -971,7 +992,7 @@ export type Database = {
           type?: string
           updated_at?: string
           updated_by?: string | null
-          value: Json
+          value: NonNullable<Json>
         }
         Update: {
           description?: string | null
@@ -981,7 +1002,7 @@ export type Database = {
           type?: string
           updated_at?: string
           updated_by?: string | null
-          value?: Json
+          value?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -997,10 +1018,11 @@ export type Database = {
           reporter_email: string
           reporter_name: string
           shift_date: string
-          sick_calls: Json
+          sick_calls: NonNullable<Json>
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           approver_email?: string | null
           area: string
@@ -1012,7 +1034,7 @@ export type Database = {
           reporter_email: string
           reporter_name: string
           shift_date: string
-          sick_calls?: Json
+          sick_calls?: NonNullable<Json>
           status?: string
           updated_at?: string
         }
@@ -1027,7 +1049,7 @@ export type Database = {
           reporter_email?: string
           reporter_name?: string
           shift_date?: string
-          sick_calls?: Json
+          sick_calls?: NonNullable<Json>
           status?: string
           updated_at?: string
         }
@@ -1042,6 +1064,7 @@ export type Database = {
           updated_by: string | null
           warn_pct: number
         }
+        ComputedFields: never
         Insert: {
           area: string
           cap_pct?: number
@@ -1075,6 +1098,7 @@ export type Database = {
           status: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           decided_at?: string | null
@@ -1124,6 +1148,7 @@ export type Database = {
           updated_at: string
           zone: string
         }
+        ComputedFields: never
         Insert: {
           area: string
           assignment_no: string
@@ -1163,6 +1188,7 @@ export type Database = {
           updated_at: string
           zone: string | null
         }
+        ComputedFields: never
         Insert: {
           area: string
           assignment_no?: string | null
@@ -1219,7 +1245,7 @@ export type Database = {
         Returns: undefined
       }
       can: { Args: { _action: string; _area?: string }; Returns: boolean }
-      current_email: { Args: never; Returns: string }
+      current_email: { Args: Record<PropertyKey, never>; Returns: string }
       derive_leave_area: {
         Args: { _staff_email: string; _staff_id: string }
         Returns: string
@@ -1257,12 +1283,15 @@ export type Database = {
         Args: { _approver: string; _override_reason: string; _rows: Json }
         Returns: Json
       }
-      is_admin: { Args: never; Returns: boolean }
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       is_area_manager_of: { Args: { _area: string }; Returns: boolean }
-      is_roster_member: { Args: never; Returns: boolean }
+      is_roster_member: { Args: Record<PropertyKey, never>; Returns: boolean }
       is_supervisor_of: { Args: { _area: string }; Returns: boolean }
-      my_area: { Args: never; Returns: string }
-      my_role: { Args: never; Returns: Database["public"]["Enums"]["app_role"] }
+      my_area: { Args: Record<PropertyKey, never>; Returns: string }
+      my_role: {
+        Args: Record<PropertyKey, never>
+        Returns: Database["public"]["Enums"]["app_role"]
+      }
       resolve_approver: { Args: { _area?: string }; Returns: string }
       revert_request_shifts: {
         Args: { _origin: string; _req: string }
